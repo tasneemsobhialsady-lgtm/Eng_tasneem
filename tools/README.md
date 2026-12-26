@@ -1,3 +1,14 @@
+# Reel tools — STYLE SINCE 2026-12-26: NO CHARACTER (Tasneem asked to stop using the persona images)
+
+Use tools/pro.js (text + UI mockups, no character) as the template, NOT persona2.js / reels_new.js / viral.js.
+Professional editing: animated background + grid, top progress bar, kinetic word-by-word titles, full-width UI mockups
+(settings menus, task manager, phone/WhatsApp screens, prompt windows), tap cursor + ripple, SFX, and xfade transitions.
+Pipeline: node pro.js → node render.js p_<reel>.json out_p_<reel> [--check] → python3 xfade.py p_<reel>.json out_p_<reel> p_<reel>.mp4
+(0.3 s transitions; scene durations in pro.js already account for the overlap) → mix music + sfx.py.
+Hook scene: no entry animation on the hook text, first frame fully visible. Never put her name or a character on designs.
+
+(Old persona notes below are kept for history only; do not use the characters.)
+
 # Reel tools (persona style, since 2026-12-25)
 
 Setup in a fresh run:
