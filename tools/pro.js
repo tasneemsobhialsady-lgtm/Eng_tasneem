@@ -283,3 +283,59 @@ ${phone(0.95, 0.55, 600)}
 ]);
 
 for (const [n, r] of [['r1', r1], ['r2', r2], ['r3', r3]]) { fs.writeFileSync(`/home/claude/build/p_${n}.json`, JSON.stringify(r)); console.log(n, r.total.toFixed(2)); }
+
+// ---------- REEL 3b: WhatsApp two-step verification ----------
+const x3 = `<style>
+.scam{position:absolute;top:240px;left:30px;right:30px;display:flex;flex-direction:column;gap:20px}
+.scam .in{align-self:flex-end;background:#202C33;border-radius:28px;padding:20px 28px;font-size:44px;line-height:1.45;max-width:92%}
+.scam .num{font-size:34px;color:#FF8A8A;font-weight:900;direction:ltr;text-align:right;margin-bottom:4px}
+.warnb{position:absolute;left:0;right:0;margin:auto;width:max-content;top:1250px;background:#FF5E5E;color:#fff;border-radius:40px;padding:14px 40px;font-size:50px;font-weight:900;white-space:nowrap;z-index:8;animation:pulse .8s ease-in-out infinite}
+.lock{position:absolute;font-size:120px;z-index:8;animation:flick .5s ease-in-out infinite alternate}
+.togc{top:820px;right:80px;left:80px;padding:44px 46px;display:flex;align-items:center;justify-content:space-between}
+.togc .nm{font-size:62px;font-weight:900}.togc .ds{font-size:40px;color:#8D97B0;font-weight:800;margin-top:6px}
+.sw{width:200px;height:104px;border-radius:60px;background:#3A4566;position:relative;direction:ltr;flex:none;animation:swon .3s both;animation-delay:var(--d)}
+.sw i{position:absolute;top:12px;left:12px;width:80px;height:80px;border-radius:50%;background:#E9EEF8;animation:kn .3s both;animation-delay:var(--d)}
+@keyframes swon{to{background:#7CF0C2}}@keyframes kn{to{left:108px;background:#0E1424}}
+.pin{position:absolute;top:500px;left:0;right:0;display:flex;justify-content:center;gap:22px;direction:ltr;z-index:4}
+.pin i{width:128px;height:160px;border-radius:30px;background:#151D33;border:4px solid #33406A;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:80px;color:#7CF0C2;position:relative}
+.pin i:after{content:"●";opacity:0;animation:on .1s both;animation-delay:var(--d)}
+.pin i{animation:pbord .1s both;animation-delay:var(--d)}@keyframes pbord{to{border-color:#7CF0C2}}
+.mail{top:900px;right:80px;left:80px;padding:34px 40px}
+.mail .lb{font-size:44px;color:#C9D1E3;font-weight:800;margin-bottom:16px}
+.mail .f{height:110px;border-radius:26px;background:#0E1424;border:3px solid #33406A;display:flex;align-items:center;padding:0 30px;font-size:50px;direction:ltr;color:#fff;overflow:hidden;white-space:nowrap}
+.mail .f span{display:inline-block;overflow:hidden;width:0;animation:typeM .8s steps(14,end) both;animation-delay:var(--d)}
+@keyframes typeM{to{width:14ch}}
+.savebtn{position:absolute;top:1220px;right:80px;left:80px;text-align:center;background:#7CF0C2;color:#0E1424;border-radius:30px;padding:22px;font-size:58px;font-weight:900;z-index:4;opacity:0;animation:pop .35s both, tapb .3s both;animation-delay:var(--d),calc(var(--d) + .4s)}
+.b3.red b{background:#FF5E5E;color:#fff}
+</style>`;
+const r3b = build([
+  { dur: 3.0, html: `${x3}
+<div class="lbl">واتساب: احمِ حسابك 🔐</div>
+<div class="hookt" style="top:170px"><div class="t" style="font-size:104px">حسابك في واتساب<br><span class="r">قد يُسرق برسالة!</span></div><div class="s">فعّل هذه الحماية الآن 👇</div></div>
+<div class="ph" style="top:700px;height:1040px"><div class="top"><div class="av" style="background:#FF8A8A">؟</div>رقم غريب</div>
+ <div class="scam"><div class="in">أرسلتُ لك رمزًا من 6 أرقام بالخطأ، أرسله لي من فضلك 🙏</div></div>
+ <div class="bar2"><div class="inp">رسالة</div><div class="snd">🎤</div></div></div>
+<div class="warnb">⚠️ احتيال لسرقة حسابك</div>` },
+  { dur: 3.2, html: `${x3}
+<div class="step"><b>1</b><span>الخطوة 1 من 2</span></div>
+<div class="ttl">${words('فعّل *التحقق بخطوتين*')}</div>
+<div class="crumbs"><span class="crumb" ${d(.2)}>⚙️ الإعدادات</span><span class="arr" ${d(.3)}>←</span><span class="crumb" ${d(.4)}>الحساب</span><span class="arr" ${d(.5)}>←</span><span class="crumb" ${d(.6)}>التحقق بخطوتين</span></div>
+<div class="card togc inz" style="--d:.8s"><div><div class="nm">التحقق بخطوتين</div><div class="ds">اضغط «تفعيل»</div></div><div class="sw" style="--d:1.7s"><i style="--d:1.7s"></i></div></div>
+<div class="ripple" style="--d:1.65s;left:260px;top:905px"></div>
+<div class="tapc" style="--d:1.0s;left:220px;top:900px">👆</div>` },
+  { dur: 3.4, html: `${x3}
+<div class="step"><b>2</b><span>الخطوة 2 من 2</span></div>
+<div class="ttl">${words('أنشئ رمزًا من *6 أرقام*')}</div>
+<div class="pin">${[0,1,2,3,4,5].map(i => `<i style="--d:${(0.5 + i * 0.14).toFixed(2)}s"></i>`).join('')}</div>
+<div class="card mail inz" style="--d:1.3s"><div class="lb">📧 أضف بريدك لاسترجاع الرمز إذا نسيته</div><div class="f"><span style="--d:1.7s">name@gmail.com</span></div></div>
+<div class="savebtn" style="--d:2.6s">حفظ ✓</div>` },
+  { dur: 3.2, html: `${x3}
+<div class="ttl">${words('⚠️ *لا ترسل أي رمز* لأحد')}</div>
+<div class="big3">
+ <div class="b3 red" style="--d:.2s"><b>✕</b><div>رمز الـ 6 أرقام في الرسائل<small>لا ترسله لأحد، حتى لو كان صديقك</small></div></div>
+ <div class="b3" style="--d:.45s"><b>🔐</b><div>رمز PIN يحميك<small>لا يدخل أحد حسابك بدونه، حتى لو أخذ رمز الرسائل</small></div></div>
+ <div class="b3" style="--d:.7s"><b>🔔</b><div>سيسألك عنه واتساب أحيانًا<small>حتى لا تنساه</small></div></div>
+</div>` },
+  cta('🔐', 'أرسله لأهلك وأصدقائك قبل أن يُسرق حساب أحدهم'),
+]);
+fs.writeFileSync('/home/claude/build/p_r3b.json', JSON.stringify(r3b)); console.log('r3b', r3b.total.toFixed(2));
