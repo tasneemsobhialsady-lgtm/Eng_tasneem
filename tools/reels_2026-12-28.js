@@ -346,34 +346,54 @@ const r2 = build([
   cta('⏱️', 'احفظه وأرسله لصديق يؤجّل كل شيء 😅'),
 ]);
 
-// ---------- REEL 3: 2026 vs 2027 handshake trend ----------
+// ---------- REEL 3: leaked passwords check ----------
+const z = `<style>
+.res{right:80px;left:80px;padding:30px 36px}
+.res h4{font-size:46px;color:#C9D1E3;margin:0 6px 14px;font-weight:900}
+.rr{display:flex;align-items:center;justify-content:space-between;height:118px;padding:0 28px;border-radius:24px;font-size:52px;font-weight:900;margin-top:14px;animation:side .4s cubic-bezier(.2,.8,.3,1) both;animation-delay:var(--d,0s)}
+.rr.red{background:rgba(255,107,107,.14);border:4px solid #FF6B6B}.rr.red b{color:#FF8A8A}
+.rr.yel{background:rgba(255,210,122,.10);border:4px solid #FFD27A}.rr.yel b{color:#FFD27A}
+.rr b{font-size:62px;direction:ltr}
+.rr .dots{direction:ltr;color:#8D97B0;letter-spacing:4px}
+.chg{margin-top:22px;text-align:center;background:#7CF0C2;color:#0E1424;border-radius:28px;padding:18px;font-size:52px;font-weight:900;animation:pop .35s both, tapb .3s both;animation-delay:var(--d),calc(var(--d) + .45s)}
+.alarm{animation:pulse .9s ease-in-out infinite}
+</style>`;
 const r3 = build([
-  { dur: 2.8, html: `${x}${y}
-<div class="lbl">ترند الذكاء الاصطناعي ✨</div>
-<div class="hookt" style="top:180px"><div class="t" style="font-size:120px">صافِح نفسك<br><span class="m">في 2027!</span></div><div class="s">ترند رأس السنة مجانًا مع Gemini 👇</div></div>
-<div class="duo"><div class="me a" style="--d:0s;opacity:1;animation:none"><div class="em">😮‍💨</div><div class="yr">2026</div><div class="ds">أنا المتعب</div></div>
-<div class="me b" style="--d:0s;animation:none"><div class="em">😎</div><div class="yr">2027</div><div class="ds">أنا الجديد</div></div>
-<div class="shake">🤝</div></div>` },
-  { dur: 3.0, html: `${x}${y}
-<div class="ttl" style="font-size:72px">${words('افتح *Gemini* واضغط ➕ <br> ثم ارفع صورتك')}</div>
-<div class="ph" style="top:560px;height:1180px;left:180px;width:720px"><div class="ghello">مرحبًا، كيف أساعدك؟</div>
- <div class="gth" style="--d:1.5s">🧑</div>
- <div class="gin"><div class="pl" style="--d:1.0s">+</div><div class="ib">اسأل Gemini</div></div></div>
-<div class="ripple" style="--d:1.0s;left:230px;top:1630px"></div><div class="tapc" style="--d:.4s;left:220px;top:1640px">👆</div>` },
-  { dur: 5.0, html: `${x}${y}
-<div class="ttl" style="top:150px;font-size:62px">${words('ثم الصق هذا الأمر 👇')}</div>
-<div class="card pwin inz" style="--d:.1s;top:290px"><div class="hd"><i></i><i></i><i></i>&nbsp;Gemini</div><div class="bd en">Use my photo. Create a realistic photo of <span class="phd">two versions of me</span> shaking hands and smiling. Left: me in <span class="phd">2026</span>, tired, casual clothes. Right: me in <span class="phd">2027</span>, confident, smart outfit. Keep my face exactly the same. Behind us a big sign: 2026 → 2027. Warm cinematic light, vertical 9:16.</div></div>
-<div class="stop" style="top:1360px">⏸️ أوقف الفيديو وانسخ الأمر</div>
-<div class="copy" style="top:1500px">الأمر كاملًا في الوصف 📌 (بالإنجليزية نتيجته أدق)</div>` },
-  { dur: 2.8, html: `${x}${y}
-<div class="ttl">${words('غيّر *«أنا 2027»* كما تحلم:')}</div>
-<div class="list">
- <div class="li" style="--d:.15s"><em>🎓</em>بثوب <span class="m">التخرّج</span></div>
- <div class="li" style="--d:.35s"><em>💼</em>في <span class="m">وظيفتي الجديدة</span></div>
- <div class="li" style="--d:.55s"><em>💪</em>بعد شهور من الرياضة</div>
+  { dur: 2.8, html: `${x}${z}
+<div class="lbl">افحص حساباتك 🔐</div>
+<div class="hookt" style="top:180px"><div class="t" style="font-size:120px">كلمة سرّك<br><span class="r">مسرّبة؟</span></div><div class="s">افحصها مجانًا في 10 ثوانٍ 👇</div></div>
+<div class="card res" style="top:820px"><h4><span class="alarm" style="display:inline-block">⚠️</span> نتيجة الفحص</h4>
+ <div class="rr red" style="animation:none">🛒 موقع تسوّق<span class="dots">••••••</span><b>مسرّبة</b></div>
+ <div class="rr red" style="animation:none">🎮 حساب لعبة<span class="dots">••••••</span><b>مسرّبة</b></div>
+ <div class="rr yel" style="animation:none">📧 بريد قديم<span class="dots">••••••</span><b>مكرّرة</b></div>
+</div>` },
+  { dur: 3.2, html: `${x}${z}
+<div class="ttl" style="font-size:72px">${words('🤖 أندرويد والكمبيوتر: *مجانًا من Google*')}</div>
+<div class="crumbs"><span class="crumb" ${d(.2)} dir="ltr">passwords.google.com</span><span class="arr" ${d(.3)}>←</span><span class="crumb" ${d(.4)} dir="ltr">Password Checkup</span></div>
+<div class="card res inz" style="--d:.6s;top:780px"><h4>🔍 فحص كلمات السر</h4>
+ <div class="rr red" style="--d:1.0s">كلمات مخترقة<b>3</b></div>
+ <div class="rr yel" style="--d:1.2s">مستخدمة أكثر من مرة<b>5</b></div>
+ <div class="rr yel" style="--d:1.4s">ضعيفة<b>2</b></div>
 </div>
-<div class="note" style="--d:.9s;top:1150px">استبدل كلمات Right: بحلمك أنت ✨<br>ولا ترفع صور غيرك بدون إذنه</div>` },
-  cta('🤝', 'أرسله لصديق ليجرّب الترند قبل رأس السنة 🎉'),
+<div class="note" style="--d:1.7s;top:1330px">يفحص كلمات السر المحفوظة في حسابك على Google</div>` },
+  { dur: 3.0, html: `${x}${z}
+<div class="ttl" style="font-size:76px">${words('📱 آيفون: *تطبيق «كلمات السر»*')}</div>
+<div class="crumbs"><span class="crumb" ${d(.2)}>🔑 كلمات السر</span><span class="arr" ${d(.3)}>←</span><span class="crumb" ${d(.4)}>الأمان</span></div>
+<div class="card res inz" style="--d:.55s;top:700px"><h4>⚠️ ظهرت في تسريب بيانات</h4>
+ <div class="rr red" style="--d:.9s">🛒 موقع تسوّق<b>!</b></div>
+ <div class="chg" style="--d:1.3s">تغيير كلمة السر</div>
+</div>
+<div class="ripple" style="--d:1.8s;left:510px;top:1110px"></div><div class="tapc" style="--d:1.2s;left:690px;top:1080px">👆</div>
+<div class="note" style="--d:1.6s;top:1330px">في iOS 18 أو أحدث</div>` },
+  { dur: 3.0, html: `${x}${z}
+<div class="ttl">${words('مسرّبة؟ *افعل هذا فورًا:*')}</div>
+<div class="list">
+ <div class="li" style="--d:.15s"><em>🔑</em>غيّرها <span class="m">الآن</span></div>
+ <div class="li" style="--d:.35s"><em>🚫</em>لا تكرّر كلمة السر نفسها</div>
+ <div class="li" style="--d:.55s"><em>🛡️</em>فعّل <span class="m">التحقق بخطوتين</span></div>
+</div>
+<div class="note" style="--d:.9s;top:1150px">ابدأ ببريدك الإلكتروني:<br>من يملكه يستطيع استرجاع كل حساباتك</div>` },
+  cta('🔐', 'أرسله لصديق يستخدم كلمة سر واحدة لكل شيء 😅'),
 ]);
 
 for (const [n, r] of [['r1', r1], ['r2', r2], ['r3', r3]]) { fs.writeFileSync(`/home/claude/build/p_${n}.json`, JSON.stringify(r)); console.log(n, r.total.toFixed(2)); }
