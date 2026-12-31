@@ -28,3 +28,9 @@ CHARACTER MUST BE FULLY VISIBLE: use object-fit:cover with object-position:50% 0
 the pose image (≈0.5–0.58 width/height), and edge-only masks (linear-gradient top 5% / bottom 75–80% / sides 12–14%,
 intersected) as in .hero4/.hero5/.sideF. Never use the radial mask on a big hero (it cut the head off pose 4).
 Check every scene's frames: whole head, hijab, face and hands visible, nothing cropped or faded over the face.
+
+# NEW STYLE SINCE 2026-12-31 (Tasneem said the reels became boring; she cannot film her screen)
+Rotate formats so no two days look alike: (1) full-screen phone/app POV (see pov_2026-12-31.js: the UI fills the whole
+frame, a white/yellow caption sticker on top, POV/situation hook), (2) before/after with the result in the first second,
+(3) "ChatGPT vs Gemini" test with the winner at the end, (4) meme/situation then the fix. Change palette/background every
+day (night purple, light, warm, etc.), one big caption per scene, 8–12 s, and a different ending each day (no fixed spinning-logo CTA).
