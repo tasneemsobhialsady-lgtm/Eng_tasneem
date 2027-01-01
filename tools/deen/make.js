@@ -57,7 +57,7 @@ const city = `<svg class="city" viewBox="0 0 1080 700" width="1080" height="700"
 const html = `${css}<div class="sky"></div><div class="stars">${stars}</div><div class="moon"></div><div class="glow"></div>${city}<div class="fog"></div><div class="rain">${drops}</div><div class="vig"></div>
 <div class="prog"><i></i></div>
 <div class="txt">
-<div class="hk">كلمتان <span>تُثقِلان ميزانك</span> 🤍</div>
+<div class="hk">كلمتان <span>تُثقِلان ميزانك</span></div>
 <div class="sep"></div>
 <div class="ln sm" style="--d:1.2s">قال رسول الله ﷺ:</div>
 <div class="ln" style="--d:2.4s">«كلمتانِ خفيفتانِ على اللسانِ،</div>
@@ -66,5 +66,5 @@ const html = `${css}<div class="sky"></div><div class="stars">${stars}</div><div
 <div class="gold" style="--d:7.8s">سبحانَ اللهِ وبحمدِه،<br>سبحانَ اللهِ العظيمِ»</div>
 <div class="src" style="--d:10.2s">متفق عليه</div>
 </div>
-<div class="end" style="--d:11.6s">قُلها الآن… وأرسلها لمن تحب 🤍<small>لعلّها تُثقِل ميزانك وميزانه</small></div>`;
+<div class="end" style="--d:11.6s">قُلها الآن… وأرسلها لمن تحب<small>لعلّها تُثقِل ميزانك وميزانه</small></div>`;
 fs.writeFileSync('/home/claude/build/deen/s.json', JSON.stringify({ scenes: [{ dur: 15, raw: true, noHandle: true, html }] }));
