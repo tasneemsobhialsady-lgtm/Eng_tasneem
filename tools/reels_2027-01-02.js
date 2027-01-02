@@ -5,6 +5,7 @@
 // usage: node reels_2027-01-02.js  -> writes /home/claude/build/e_r1.json e_r2.json e_r3.json
 const fs = require('fs'); const TR = 0.3;
 const common = `
+.sndst{position:absolute;left:90px;right:90px;z-index:25;text-align:center;border-radius:60px;padding:18px 30px;font-size:52px;font-weight:900;box-shadow:0 18px 40px rgba(0,0,0,.25);animation:zpulse 1.2s ease-in-out infinite}
 .gbar{position:absolute;top:0;left:0;right:0;height:12px;z-index:30}
 .gbar i{position:absolute;right:0;top:0;bottom:0;width:var(--a);animation:gb var(--dur) linear both}
 @keyframes gb{to{width:var(--b)}}
@@ -156,7 +157,7 @@ const r2 = build(c2, '', ['#2A2A2A', '#FFD43B'], [
 <div class="q2msg" style="top:790px;animation:none">شكرًا لتواصلك، سيتم الردّ خلال 48 ساعة<small>ردّ آلي</small></div>
 <div class="q2msg" style="top:1030px;--d:.5s">شكرًا لتواصلك، سيتم الردّ خلال 48 ساعة<small>ردّ آلي</small></div>
 <div class="q2msg" style="top:1270px;--d:1.0s">شكرًا لتواصلك، سيتم الردّ خلال 48 ساعة<small>ردّ آلي</small></div>
-<div class="q2seen" style="--d:1.5s;top:1520px">✓✓ تمت القراءة… ولا حلّ</div>${h2}` },
+<div class="q2seen" style="--d:1.5s;top:1500px">✓✓ تمت القراءة… ولا حلّ</div><div class="sndst" style="top:1620px;background:#FFD43B;color:#111">📤 أرسله لمن ينتظر ردّ الشركة</div>${h2}` },
   { dur: 5.3, html: `${top2b}
 <div class="q2stk" style="top:170px;font-size:64px">⏸️ أوقف الفيديو وانسخ الأمر</div>
 <div class="q2user">${PROMPT}</div>
@@ -233,7 +234,7 @@ const r3 = build(c3, bg3, ['#FECDD3', '#0F172A'], [
 <div class="s3ph" style="top:620px;left:60px"><div class="sc" style="background:linear-gradient(#111,#333)"></div><div class="lb">جوال اللص</div></div>
 <div class="s3sim mv" style="top:780px;right:130px"></div>
 <div class="s3otp" style="--d:1.5s;top:520px;left:10px">💬 رمز التحقق: <b class="ltr">482-193</b></div>
-<div class="s3cap" style="--d:1.8s;top:1350px">يضعها في جوال آخر<br>و<span>تصله رموز حساباتك</span>!</div></div>${h3}` },
+<div class="sndst" style="top:1580px;background:#0F172A;color:#fff;right:240px;left:90px">📤 أرسله لأهلك الآن</div><div class="s3cap" style="--d:1.8s;top:1300px">يضعها في جوال آخر<br>و<span>تصله رموز حساباتك</span>!</div></div>${h3}` },
   { dur: 3.0, html: `${rib(1)}<div class="s3main"><div class="s3tt">آيفون: فعّل<br><span>رمز PIN للشريحة</span> 🔐</div>
 <div class="s3path"><i style="--d:.1s">الإعدادات</i><u>←</u><i style="--d:.25s">الخلوي</i><u>←</u><i class="ltr" style="--d:.4s">SIM PIN</i></div>
 <div class="s3set" style="--d:.4s;top:640px"><div class="hd">الخلوي</div><div class="rw"><span class="ltr">SIM PIN</span><span class="s3tg" style="--d:1.4s"></span></div></div>
